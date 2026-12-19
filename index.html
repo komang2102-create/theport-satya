@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070b14">
+  <meta name="description" content="Portofolio pribadi I Komang Satya Putra Wijaya — mahasiswa Manajemen Konsentrasi Keuangan, finance enthusiast, dan Microsoft Excel educator.">
+  <title>I Komang Satya Putra Wijaya — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { ink: '#070b14', emerald: '#10b981', gold: '#f59e0b' }, fontFamily: { sans: ['Plus Jakarta Sans','sans-serif'], display: ['Space Grotesk','sans-serif'] } } } };
+  </script>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="spotlight" id="spotlight"></div>
+  <div class="preloader" id="preloader" aria-label="Memuat halaman"><div class="preloader-mark">KS<span>.</span></div><div class="preloader-line"><i></i></div></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav-shell container" aria-label="Navigasi utama">
+      <a class="brand" href="#home" aria-label="Satya — Beranda"><span class="brand-mark">KS</span><span>satya<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">Tentang</a><a href="#skills">Keahlian</a><a href="#experience">Pengalaman</a><a href="#education">Pendidikan</a><a href="#awards">Sertifikat</a>
+        <a class="nav-contact" href="#contact">Hubungi Saya <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-pad" id="home">
+      <canvas id="particleCanvas" aria-hidden="true"></canvas>
+      <div class="hero-grid container">
+        <div class="hero-copy">
+          <div class="eyebrow reveal"><span class="status-dot"></span> TERBUKA UNTUK KOLABORASI & PELUANG</div>
+          <p class="hero-intro reveal">Halo, saya</p>
+          <h1 class="hero-title reveal">I Komang Satya<br><span>Putra Wijaya</span><b class="title-period">.</b></h1>
+          <div class="role-line reveal"><span class="role-prefix">Saya seorang</span><span class="typed-text" id="typedText"></span><span class="typing-caret">|</span></div>
+          <p class="hero-description reveal">Mahasiswa Manajemen Konsentrasi Keuangan di Universitas Bumigora yang berfokus pada analisis keuangan, edukasi Microsoft Excel, dan pengembangan konten digital.</p>
+          <div class="hero-actions reveal">
+            <a class="btn btn-primary magnetic" href="#experience">Lihat Pengalaman <i data-lucide="arrow-down-right"></i></a>
+            <a class="btn btn-secondary magnetic" href="#contact">Hubungi Saya <i data-lucide="send"></i></a>
+          </div>
+          <div class="hero-social reveal"><span>TERHUBUNG</span><a href="mailto:komang2102@gmail.com" aria-label="Email"><i data-lucide="mail"></i></a><a href="https://wa.me/6287765793372" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i data-lucide="message-circle"></i></a><span class="social-rule"></span><span class="location-label"><i data-lucide="map-pin"></i> Mataram, Indonesia</span></div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="hero-glass-card tilt-card" data-tilt>
+            <div class="card-topline"><span>PERSONAL PROFILE</span><span class="live-indicator">● LIVE</span></div>
+            <img class="profile-photo" src="https://drive.google.com/thumbnail?id=1PpCORU4w_rUp-znd8odpTDIdijCBk6vK&amp;sz=w1000" alt="Foto profil I Komang Satya Putra Wijaya" loading="eager">
+            <div class="profile-caption"><span class="caption-line"></span><span>FINANCE × TECHNOLOGY</span></div>
+            <div class="profile-bottom"><div><small>BASED IN</small><strong>West Nusa Tenggara</strong></div><i data-lucide="scan"></i></div>
+          </div>
+          <div class="float-chip chip-excel"><span class="chip-icon"><i data-lucide="table-2"></i></span><span><b>Microsoft Excel</b><small>Educator & Mentor</small></span></div>
+          <div class="float-chip chip-finance"><span class="chip-icon gold-icon"><i data-lucide="chart-no-axes-combined"></i></span><span><b>Finance</b><small>Analysis & Research</small></span></div>
+          <div class="hero-coordinate">08°35' S&nbsp; 116°07' E</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>SCROLL TO EXPLORE</span><div class="scroll-line"><i></i></div><span>01 / 06</span></div>
+    </section>
+
+    <section class="stats-strip container reveal" aria-label="Statistik singkat">
+      <div class="stat-item"><span class="stat-number" data-count="2">0</span><span class="stat-suffix">+</span><div><strong>Bidang Fokus</strong><small>Finance & Technology</small></div></div>
+      <div class="stat-item"><span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span><div><strong>Pengalaman Utama</strong><small>Mengajar & pengabdian</small></div></div>
+      <div class="stat-item"><span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span><div><strong>Penghargaan & Sertifikasi</strong><small>Pencapaian profesional</small></div></div>
+      <div class="stat-note"><i data-lucide="sparkles"></i><span>Belajar, bertumbuh,<br>dan memberi dampak.</span></div>
+    </section>
+
+    <section class="section section-pad" id="about">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">01 — ABOUT ME</span><h2>Mengenal lebih<br><em>dekat.</em></h2></div><p class="heading-aside">Membangun kompetensi melalui pengetahuan, pengalaman, dan kontribusi nyata.</p></div>
+        <div class="about-grid">
+          <div class="about-statement reveal"><span class="quote-mark">“</span><p>Finance-minded.<br><span>Technology-driven.</span><br>Impact-oriented.</p><div class="statement-line"></div><small>PERSONAL PRINCIPLES / 2026</small></div>
+          <div class="about-content reveal"><p>Saya adalah mahasiswa Program Studi S1 Manajemen Konsentrasi Keuangan di Universitas Bumigora. Di kelas, saya dipercaya menjadi ketua tingkat pada mata kuliah konsentrasi sehingga melatih kemampuan manajemen waktu dan administrasi kegiatan kampus.</p><p>Saya memiliki kemampuan komunikasi yang baik serta mahir mengoperasikan Microsoft Office (Word, Excel, PowerPoint) dan Canva, yang membawa saya terlibat aktif dalam program pengabdian masyarakat dan dipercaya menjadi Asisten Dosen.</p><div class="about-tags"><span><i data-lucide="trending-up"></i> Financial Analysis</span><span><i data-lucide="graduation-cap"></i> Education</span><span><i data-lucide="palette"></i> Digital Creativity</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">02 — CAPABILITIES</span><h2>Tools & <em>skills.</em></h2></div><p class="heading-aside">Perpaduan kemampuan teknis dan interpersonal untuk menghasilkan pekerjaan yang terstruktur dan berdampak.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card skill-feature tilt-card reveal" data-tilt><div class="skill-card-head"><span class="skill-index">A / 01</span><i data-lucide="laptop-minimal"></i></div><h3>Hard Skills</h3><p>Tools produktivitas dan kreativitas digital.</p><div class="skill-list"><span><i data-lucide="file-spreadsheet"></i> Microsoft Excel</span><span><i data-lucide="file-text"></i> Microsoft Word</span><span><i data-lucide="presentation"></i> Microsoft PowerPoint</span><span><i data-lucide="pen-tool"></i> Canva</span></div><div class="card-orb"></div></article>
+          <article class="skill-card tilt-card reveal" data-tilt><div class="skill-card-head"><span class="skill-index">B / 02</span><i data-lucide="users-round"></i></div><h3>Soft Skills</h3><p>Fondasi kolaborasi, kepemimpinan, dan pemecahan masalah.</p><div class="skill-list"><span><i data-lucide="messages-square"></i> Komunikasi</span><span><i data-lucide="calendar-clock"></i> Manajemen Waktu</span><span><i data-lucide="lightbulb"></i> Problem Solving</span><span><i data-lucide="users"></i> Kepemimpinan & Administrasi</span></div><div class="card-orb orb-gold"></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="experience">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">03 — EXPERIENCE</span><h2>Experience that<br><em>matters.</em></h2></div><p class="heading-aside">Ruang belajar terbaik hadir ketika pengetahuan dibagikan dan diterapkan untuk membantu orang lain.</p></div>
+        <div class="timeline" id="timeline">
+          <div class="timeline-track"><span class="timeline-fill" id="timelineFill"></span></div>
+          <article class="timeline-item reveal"><div class="timeline-marker"><i data-lucide="briefcase-business"></i></div><div class="timeline-date">FEBRUARI 2026 <span class="current-tag">INTERNSHIP</span></div><div class="timeline-card tilt-card" data-tilt><div class="timeline-card-top"><div><h3>Dinas Perhubungan Kota Mataram</h3><p>Internship</p></div><span class="timeline-number">01</span></div><ul><li>Membantu merekapitulasi data-data pada kantor.</li><li>Membantu proses penyesuaian apabila terdapat perubahan anggaran biaya pada kantor.</li><li>Menyusun dan membantu penyusunan dokumen hingga proses pengantaran dokumen ke BKD.</li></ul><div class="timeline-tags"><span>Data Recapitulation</span><span>Budget Administration</span><span>Document Management</span></div><img class="experience-photo" src="https://drive.google.com/thumbnail?id=14EAtZ63lekwvGbHlgN_KUmgsCpPARqof&amp;sz=w1200" alt="Dokumentasi internship di Dinas Perhubungan Kota Mataram" loading="lazy"></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker"><i data-lucide="graduation-cap"></i></div><div class="timeline-date">OKTOBER — JANUARI 2026 <span class="current-tag">ACADEMIC</span></div><div class="timeline-card tilt-card" data-tilt><div class="timeline-card-top"><div><h3>Asisten Dosen Keuangan</h3><p>Asisten Dosen</p></div><span class="timeline-number">02</span></div><ul><li>Membantu mengajar mata kuliah Keuangan pada mahasiswa semester 3.</li><li>Membantu dalam pengawasan saat ujian berlangsung.</li></ul><div class="timeline-tags"><span>Teaching</span><span>Finance</span><span>Academic Support</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker"><i data-lucide="globe-2"></i></div><div class="timeline-date">JUNI — DESEMBER 2025 <span class="current-tag">COMMUNITY</span></div><div class="timeline-card tilt-card" data-tilt><div class="timeline-card-top"><div><h3>Tim Pengabdian BIMA Kemendiktisaintek</h3><p>Anggota Tim Pengabdian · Desa Sangkabira, Sembalun</p></div><span class="timeline-number">03</span></div><ul><li>Mengelola Instagram dan mempublikasikan seluruh kegiatan di Desa Sangkabira, Sembalun.</li><li>Membantu mengelola dan mengembangkan website untuk memperkenalkan Desa Sangkabira.</li><li>Membantu mendesain foto dan materi visual Desa Sangkabira menggunakan Canva.</li></ul><div class="timeline-tags"><span>Social Media</span><span>Website</span><span>Canva</span></div><img class="experience-photo" src="https://drive.google.com/thumbnail?id=19wLkL25aodvK3y3iDFfzShL3f-PSO3DN&amp;sz=w1200" alt="Dokumentasi kegiatan pengabdian masyarakat" loading="lazy"></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker"><i data-lucide="file-spreadsheet"></i></div><div class="timeline-date">NOVEMBER 2025 <span class="current-tag">EDUCATION</span></div><div class="timeline-card tilt-card" data-tilt><div class="timeline-card-top"><div><h3>MTs Nurul Islah Gegelang</h3><p>Ketua Tim Pengajar</p></div><span class="timeline-number">04</span></div><ul><li>Menjadi ketua tim pengajar pelatihan Microsoft Excel di MTs Nurul Islah Gegelang.</li><li>Menjelaskan penerapan praktis Excel agar bermanfaat di masa mendatang.</li></ul><div class="timeline-tags"><span>Microsoft Excel</span><span>Leadership</span><span>Teaching</span></div><img class="experience-photo" src="https://drive.google.com/thumbnail?id=1TsxDdvk3ltKRq7dYymbX4JuHewdiEJGi&amp;sz=w1200" alt="Dokumentasi mengajar Microsoft Excel di MTs Nurul Islah Gegelang" loading="lazy"></div></article>
+          <article class="timeline-item reveal"><div class="timeline-marker"><i data-lucide="heart-handshake"></i></div><div class="timeline-date">MEI 2025 <span class="current-tag">VOLUNTEERING</span></div><div class="timeline-card tilt-card" data-tilt><div class="timeline-card-top"><div><h3>Panti Asuhan Patmos</h3><p>Anggota Tim Pengajar</p></div><span class="timeline-number">05</span></div><ul><li>Menjadi tim pengajar Microsoft Excel di Panti Asuhan Patmos.</li><li>Mengedukasi pentingnya menabung dan cara mencatat tabungan menggunakan Excel.</li></ul><div class="timeline-tags"><span>Financial Literacy</span><span>Excel</span><span>Community</span></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad education-section" id="education">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">04 — EDUCATION</span><h2>Learning is a<br><em>journey.</em></h2></div><p class="heading-aside">Pendidikan menjadi fondasi untuk terus mengembangkan perspektif dan kapasitas diri.</p></div>
+        <div class="education-grid">
+          <article class="education-card main-education tilt-card reveal" data-tilt><div class="education-icon"><i data-lucide="university"></i></div><span class="education-period">CURRENT</span><h3>Universitas Bumigora</h3><p>S1 Manajemen · Konsentrasi Keuangan</p><div class="education-status"><span class="status-dot"></span> Sedang menempuh pendidikan</div><div class="favorite-courses"><small>FAVORITE COURSES</small><div><span>Analisis Keuangan</span><span>Pengantar Komputer</span><span>Manajemen Investasi dan Pasar Modal</span><span>Creative Thinking</span></div></div></article>
+          <article class="education-card tilt-card reveal" data-tilt><div class="education-icon gold-bg"><i data-lucide="school"></i></div><span class="education-period">COMPLETED</span><h3>SMA Negeri 8 Mataram</h3><p>Pendidikan Menengah Atas</p><div class="grade-display"><strong>87,03</strong><span>Rata-rata nilai rapor</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="awards">
+      <div class="container">
+        <div class="section-heading reveal"><div><span class="section-kicker">05 — RECOGNITION</span><h2>Awards &<br><em>certificates.</em></h2></div><p class="heading-aside">Apresiasi dan sertifikasi sebagai bagian dari proses belajar yang berkelanjutan.</p></div>
+        <div class="awards-grid">
+          <article class="award-card tilt-card reveal" data-tilt><div class="award-icon"><i data-lucide="medal"></i></div><span class="award-type">ACHIEVEMENT</span><h3>Medali Emas Bidang Ekonomi</h3><p>Diselenggarakan oleh PUSKANAS.</p><span class="award-arrow"><i data-lucide="arrow-up-right"></i></span></article>
+          <article class="award-card tilt-card reveal" data-tilt><div class="award-icon"><i data-lucide="chart-no-axes-combined"></i></div><span class="award-type">CERTIFICATION</span><h3>Sekolah Pasar Modal Level 1</h3><p>IDX — Bursa Efek Indonesia.</p><span class="award-arrow"><i data-lucide="arrow-up-right"></i></span></article>
+          <article class="award-card tilt-card reveal" data-tilt><div class="award-icon"><i data-lucide="award"></i></div><span class="award-type">CERTIFICATION</span><h3>Sertifikat Webinar Nasional</h3><p>Partisipasi dalam kegiatan webinar nasional.</p><span class="award-arrow"><i data-lucide="arrow-up-right"></i></span></article>
+        </div>
+        <div class="cert-cta reveal"><div><span class="section-kicker">DOCUMENTATION</span><h3>Explore my credentials.</h3><p>Lihat dokumentasi sertifikat dan pencapaian lainnya.</p></div><a class="btn btn-primary magnetic shimmer-btn" href="https://drive.google.com/drive/folders/1208jh7t8kx94k2ceXfzDQETFO0YrxJIh?usp=drive_link" target="_blank" rel="noopener noreferrer">Lihat Semua Sertifikat <i data-lucide="external-link"></i></a></div>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="container contact-container">
+        <div class="contact-top reveal"><span class="section-kicker">06 — GET IN TOUCH</span><span class="contact-availability"><i class="status-dot"></i> AVAILABLE FOR OPPORTUNITIES</span></div>
+        <div class="contact-main reveal"><h2>Let's create<br><em>something meaningful.</em></h2><p>Punya ide, peluang kolaborasi, atau ingin berdiskusi? Saya terbuka untuk terhubung.</p><a class="contact-email" href="mailto:komang2102@gmail.com">komang2102@gmail.com <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="contact-details reveal">
+          <div class="contact-detail"><span class="detail-icon"><i data-lucide="mail"></i></span><div><small>EMAIL</small><a href="mailto:komang2102@gmail.com">komang2102@gmail.com</a></div><button class="copy-btn" data-copy="komang2102@gmail.com" aria-label="Salin email"><i data-lucide="copy"></i></button></div>
+          <div class="contact-detail"><span class="detail-icon"><i data-lucide="phone"></i></span><div><small>WHATSAPP / TELEPON</small><a href="https://wa.me/6287765793372" target="_blank" rel="noopener noreferrer">087765793372</a></div><button class="copy-btn" data-copy="087765793372" aria-label="Salin nomor WhatsApp"><i data-lucide="copy"></i></button></div>
+          <div class="contact-detail address-detail"><span class="detail-icon"><i data-lucide="map-pin"></i></span><div><small>ADDRESS</small><p>Jl. Pantai Sangiang No. 146, Pagutan Barat, Kota Mataram, Nusa Tenggara Barat 83127</p></div></div>
+        </div>
+        <footer class="footer"><a class="brand" href="#home"><span class="brand-mark">KS</span><span>satya<span class="brand-dot">.</span></span></a><span>© 2026 I Komang Satya Putra Wijaya. All rights reserved.</span><a class="back-top" href="#home">BACK TO TOP <i data-lucide="arrow-up"></i></a></footer>
+      </div>
+    </section>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"><i data-lucide="check-circle-2"></i><span>Berhasil disalin!</span></div>
+  <script src="script.js"></script>
+</body>
+</html>
